@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Training artifacts
+runs/
+*.pt
+weights/
+*.onnx
+*.engine
+
+# Dataset
+data/*
+!data/.gitkeep
+
+# Logs
+*.log
+logs/
+tensorboard/
+
+# Environment
+.env
+.venv
+venv/
+ENV/
+
+# OS specific
+.DS_Store
+Thumbs.db
